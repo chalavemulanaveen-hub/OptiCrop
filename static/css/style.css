@@ -1,0 +1,21 @@
+body{
+    background:#eef7ee;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+h1,h2{
+    font-weight:bold;
+}
+
+footer{
+    margin-top:50px;
+}
+
+.btn-success{
+    padding:10px 30px;
+}
