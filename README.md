@@ -60,6 +60,10 @@ OptiCrop/
 
 Chalavemula Naveen
 
-B.Tech - Electrical and Electronics Engineering
+Role: Team Leader
 
-AITS Tirupati
+B.Tech – Electrical and Electronics Engineering
+
+Annamacharya Institute of Technology and Sciences (AITS), Tirupati
+
+This repository contains the work of the OptiCrop team project, led by Chalavemula Naveen.
